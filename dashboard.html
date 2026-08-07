@@ -1,0 +1,764 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+      name="viewport"
+    />
+    <title>Danvic Learner Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Manrope:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e5e2e1",
+              background: "#fcf9f8",
+              "surface-container-highest": "#e5e2e1",
+              outline: "#72796e",
+              "on-secondary-fixed": "#002202",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#313030",
+              "surface-tint": "#3c6936",
+              "surface-container-high": "#eae7e7",
+              primary: "#002402",
+              "primary-fixed": "#bcf0b0",
+              "primary-container": "#0e3b0e",
+              surface: "#fcf9f8",
+              "on-background": "#1c1b1b",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#a1d496",
+              "on-tertiary-container": "#c59300",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f6f3f2",
+              "on-tertiary-fixed-variant": "#5c4300",
+              "on-error": "#ffffff",
+              "tertiary-container": "#433000",
+              "on-primary-container": "#77a76e",
+              "secondary-container": "#aff4a3",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed-variant": "#125215",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#245021",
+              "outline-variant": "#c2c9bc",
+              "tertiary-fixed-dim": "#f6be39",
+              "on-surface": "#1c1b1b",
+              "primary-fixed-dim": "#a1d496",
+              "on-secondary": "#ffffff",
+              tertiary: "#291c00",
+              "secondary-fixed-dim": "#94d78a",
+              "on-primary-fixed": "#002202",
+              "on-secondary-container": "#347130",
+              "tertiary-fixed": "#ffdfa0",
+              error: "#ba1a1a",
+              "secondary-fixed": "#aff4a3",
+              "error-container": "#ffdad6",
+              "on-primary": "#ffffff",
+              secondary: "#2e6b2b",
+              "on-surface-variant": "#42493f",
+              "surface-container": "#f0eded",
+              "on-tertiary-fixed": "#261a00",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "stack-sm": "0.5rem",
+              "stack-md": "1rem",
+              "stack-xs": "0.25rem",
+              "stack-xl": "4rem",
+              "margin-mobile": "1rem",
+              "container-max": "1280px",
+              gutter: "1.5rem",
+              "stack-lg": "2rem",
+              "margin-desktop": "2rem",
+            },
+            fontFamily: {
+              "body-sm": ["Inter"],
+              "headline-xl": ["Manrope"],
+              "label-md": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-md": ["Manrope"],
+              "headline-lg": ["Manrope"],
+              "body-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Manrope"],
+              "headline-sm": ["Manrope"],
+            },
+            fontSize: {
+              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "headline-xl": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .premium-lift {
+        box-shadow: 0 10px 30px -10px rgba(14, 59, 14, 0.08);
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-surface font-body-md min-h-screen pb-24">
+    <!-- TopAppBar -->
+    <header
+      class="bg-surface dark:bg-surface-container-highest border-b border-outline-variant dark:border-outline flex justify-between items-center px-4 h-16 w-full fixed top-0 z-50"
+    >
+      <div class="flex items-center gap-4">
+        <h1
+          class="text-headline-sm font-headline-sm font-bold text-primary-container dark:text-inverse-primary"
+        >
+          DANVIC PETROLEUM
+        </h1>
+      </div>
+      <nav class="hidden md:flex gap-8 items-center h-full">
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-on-surface-variant dark:text-surface-variant text-label-md hover:bg-surface-variant px-2 py-1 rounded transition-all active:scale-95"
+          href="catalog.html"
+          >Catalog</a
+        >
+        <a
+          class="text-primary dark:text-primary-fixed-dim font-bold text-label-md transition-all active:scale-95"
+          href="dashboard.html"
+          >Dashboard</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="my-learning.html"
+          >My Learning</a
+        >
+      </nav>
+      <div class="flex items-center gap-2">
+        <button
+          class="p-2 hover:bg-surface-variant rounded-full transition-colors active:scale-95 md:hidden"
+        >
+          <span class="material-symbols-outlined text-primary-container"
+            >menu</span
+          >
+        </button>
+        <div
+          class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden border-2 border-primary-container"
+        >
+          <img
+            class="w-full h-full object-cover"
+            data-alt="A professional headshot of a senior geoscientist in corporate business attire, captured in a brightly lit, high-end office environment with architectural glass in the background. The lighting is soft and flattering, emphasizing authority and intelligence. The image is crisp, modern, and perfectly fits a high-trust energy industry training portal aesthetic."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5BePYiGjx35Y_cjv_C_9lkuqwi0LCebfnYkzS08pbL8HFcmdYrqbailW1K5PtRIMZfc3_emFaazD7bdVOehLCx8vgRx3nr9ehlSMbQHG9ObTHRw37puHXUEKu-OLU02xOPEPMteJZ63r-v0jpBc-O8JzomB4lSd-ZykakD36x8UwyrYfZGoGAb2iX1WXF8Du9fymU0znbS28e5lceuLeFlIgmX5aDd0do_TvIioQk3j38iD6Ciuu2uhOR3CzQ2SBoG_uX1oFXFqVT"
+          />
+        </div>
+      </div>
+    </header>
+    <main
+      class="pt-24 px-4 md:px-margin-desktop max-w-container-max mx-auto space-y-stack-lg"
+    >
+      <!-- Welcome Section -->
+      <section
+        class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4"
+      >
+        <div>
+          <p
+            class="text-label-md font-label-md text-secondary uppercase tracking-widest"
+          >
+            Learner Dashboard
+          </p>
+          <h2
+            class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-primary-container"
+          >
+            Welcome back, Senior Geoscientist.
+          </h2>
+        </div>
+        <div class="flex gap-2">
+          <button
+            class="bg-primary-container text-white px-6 py-2 text-label-md font-label-md rounded-lg flex items-center gap-2 premium-lift active:opacity-80 transition-opacity"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >play_circle</span
+            >
+            Resume Last Lesson
+          </button>
+        </div>
+      </section>
+      <!-- Stats Bento Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <div
+          class="bg-surface-container-lowest p-6 border border-outline-variant premium-lift rounded-lg relative overflow-hidden group"
+        >
+          <div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+          <div class="flex justify-between items-start">
+            <span class="material-symbols-outlined text-secondary text-[32px]"
+              >auto_stories</span
+            >
+            <span
+              class="text-label-sm font-label-sm text-on-surface-variant bg-surface-variant px-2 py-1 rounded"
+              >+2 this week</span
+            >
+          </div>
+          <div class="mt-4">
+            <p class="text-headline-xl font-headline-xl text-primary-container">
+              04
+            </p>
+            <p class="text-body-sm font-body-sm text-on-surface-variant">
+              Courses Active
+            </p>
+          </div>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-6 border border-outline-variant premium-lift rounded-lg relative overflow-hidden"
+        >
+          <div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+          <div class="flex justify-between items-start">
+            <span class="material-symbols-outlined text-secondary text-[32px]"
+              >schedule</span
+            >
+            <span
+              class="text-label-sm font-label-sm text-on-surface-variant bg-surface-variant px-2 py-1 rounded"
+              >82% of goal</span
+            >
+          </div>
+          <div class="mt-4">
+            <p class="text-headline-xl font-headline-xl text-primary-container">
+              12.5
+            </p>
+            <p class="text-body-sm font-body-sm text-on-surface-variant">
+              Learning Hours
+            </p>
+          </div>
+        </div>
+        <div
+          class="bg-surface-container-lowest p-6 border border-outline-variant premium-lift rounded-lg relative overflow-hidden"
+        >
+          <div class="absolute top-0 left-0 w-1 h-full bg-secondary"></div>
+          <div class="flex justify-between items-start">
+            <span class="material-symbols-outlined text-secondary text-[32px]"
+              >workspace_premium</span
+            >
+            <span
+              class="text-label-sm font-label-sm text-on-surface-variant bg-surface-variant px-2 py-1 rounded"
+              >View Wallet</span
+            >
+          </div>
+          <div class="mt-4">
+            <p class="text-headline-xl font-headline-xl text-primary-container">
+              08
+            </p>
+            <p class="text-body-sm font-body-sm text-on-surface-variant">
+              Certificates Earned
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Continue Learning - Horizontal Scroll -->
+      <section class="space-y-4">
+        <div class="flex justify-between items-center">
+          <h3 class="text-headline-sm font-headline-sm text-primary-container">
+            Continue Learning
+          </h3>
+          <button
+            class="text-label-md font-label-md text-secondary hover:underline"
+          >
+            View All
+          </button>
+        </div>
+        <div class="flex gap-gutter overflow-x-auto pb-4 hide-scrollbar snap-x">
+          <!-- Card 1 -->
+          <div
+            class="min-w-[320px] md:min-w-[400px] bg-surface-container-lowest border border-outline-variant premium-lift snap-start rounded-lg group"
+          >
+            <div class="h-40 overflow-hidden relative">
+              <img
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                data-alt="A wide-angle, cinematic photograph of a high-tech seismic survey operation in a vast desert landscape at sunset. The lighting is dramatic, with warm oranges and deep purples reflecting off industrial equipment and digital interfaces. The scene is clean and professional, representing advanced petroleum engineering and geosciences."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAJ5lN5nmtiZQZlxkRC2JGXFF6bEiCASaL38MAgDpwp2ArdqYRHRlSbv7dHrFZaW8_DPbbhwQJhy-7pi-dC_wb06a48RMtQzWhPGXJ3QsSokW4sJA17i1VrP0gbVnIZKBrP-ZAhKqtTWjSch6gpHD8v4Bsolh9oKh7_RKHbVP61yXqpGpFfK0KcKzygfAlPygMHWJEH4LispqBudcTk-kC8OgpSZEpCFriaeXjMOkGasxwYUGx2tSiO2hX73UScdPNK6spV6lU4RsE"
+              />
+              <div
+                class="absolute top-3 left-3 bg-primary-container/80 backdrop-blur text-white text-[10px] uppercase font-bold tracking-widest px-2 py-1 rounded"
+              >
+                Advanced
+              </div>
+            </div>
+            <div class="p-5 space-y-4">
+              <h4
+                class="text-headline-sm font-headline-sm text-primary-container"
+              >
+                3D Seismic Interpretation
+              </h4>
+              <div class="space-y-2">
+                <div class="flex justify-between text-label-sm font-label-sm">
+                  <span class="text-on-surface-variant">Progress</span>
+                  <span class="text-primary-container font-bold">68%</span>
+                </div>
+                <div
+                  class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden"
+                >
+                  <div
+                    class="bg-secondary h-full rounded-full"
+                    style="width: 68%"
+                  ></div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center pt-2">
+                <span
+                  class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >timer</span
+                  >
+                  4h 20m left
+                </span>
+                <button
+                  class="text-secondary font-bold text-label-md flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                >
+                  Resume
+                  <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="min-w-[320px] md:min-w-[400px] bg-surface-container-lowest border border-outline-variant premium-lift snap-start rounded-lg group"
+          >
+            <div class="h-40 overflow-hidden relative">
+              <img
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                data-alt="Close-up shot of a modern drill bit assembly and technical blueprints in a bright engineering lab. The aesthetic is extremely sharp, focusing on precision mechanical details and high-grade materials. The lighting is cool, clinical, and professional, characteristic of a top-tier energy sector technical facility."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzr-d4A1Zhh7SxtFdUKiaxn3bPFbZ7TeQAcLFj-yWgRcxjh85DHD8xjpz-mdkOS6eQ5Br3EgBknkTYhN_bGf1AHGftoT1Hc_DzMeeiNY1-AQaLm_zlbxer5gD1mtSIxHke0lowZfmwDs05mdrxtOjgRgZ7BYIv4L_MqJ9EaboIE3Y46CjY8tw-4Kz3nHlXJ1NKJQmS7-pLAEHVRvzHl4zZb8r7e9F8bnuWzctbg9xNqQfel2Uy3sXC5CCzEJbqNDOs62w5l0beyPey"
+              />
+              <div
+                class="absolute top-3 left-3 bg-primary-container/80 backdrop-blur text-white text-[10px] uppercase font-bold tracking-widest px-2 py-1 rounded"
+              >
+                Executive
+              </div>
+            </div>
+            <div class="p-5 space-y-4">
+              <h4
+                class="text-headline-sm font-headline-sm text-primary-container"
+              >
+                Subsurface Asset Management
+              </h4>
+              <div class="space-y-2">
+                <div class="flex justify-between text-label-sm font-label-sm">
+                  <span class="text-on-surface-variant">Progress</span>
+                  <span class="text-primary-container font-bold">25%</span>
+                </div>
+                <div
+                  class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden"
+                >
+                  <div
+                    class="bg-secondary h-full rounded-full"
+                    style="width: 25%"
+                  ></div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center pt-2">
+                <span
+                  class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >timer</span
+                  >
+                  12h left
+                </span>
+                <button
+                  class="text-secondary font-bold text-label-md flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                >
+                  Resume
+                  <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="min-w-[320px] md:min-w-[400px] bg-surface-container-lowest border border-outline-variant premium-lift snap-start rounded-lg group"
+          >
+            <div class="h-40 overflow-hidden relative">
+              <img
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                data-alt="A futuristic digital twin of an offshore oil platform rendered in a sleek, semi-transparent wireframe style with glowing green data points. The background is a deep charcoal, making the emerald highlights pop. This sophisticated 3D visualization represents cutting-edge digital transformation in the energy industry."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAARoSmKhIcDX-ysL1ekRFOYK_8qDeIT6y8tOvLiYqEk4Pxwank605-NyRgGm-uAb3c_9qTWQNU1S90ERWWtbIl9e-uVwYSzZNxYq5lv-JMF_PgKo6bPqqPZb_LqLGlKUbP4RlADe58vgLL8OUC7u1uUZxNvqwhThRCuLyiYq447PqgJjLVOFha9oKHtSipwhe9mS9HHXwV6N5gkL3sMFTM7pz_l4UYwnfLzr7CR5baB4UNR8HP2q20LdlpwQjeSiPCRqrs5Wh_FM3C"
+              />
+              <div
+                class="absolute top-3 left-3 bg-primary-container/80 backdrop-blur text-white text-[10px] uppercase font-bold tracking-widest px-2 py-1 rounded"
+              >
+                Expert
+              </div>
+            </div>
+            <div class="p-5 space-y-4">
+              <h4
+                class="text-headline-sm font-headline-sm text-primary-container"
+              >
+                Reservoir Characterization
+              </h4>
+              <div class="space-y-2">
+                <div class="flex justify-between text-label-sm font-label-sm">
+                  <span class="text-on-surface-variant">Progress</span>
+                  <span class="text-primary-container font-bold">89%</span>
+                </div>
+                <div
+                  class="w-full h-1.5 bg-surface-variant rounded-full overflow-hidden"
+                >
+                  <div
+                    class="bg-secondary h-full rounded-full"
+                    style="width: 89%"
+                  ></div>
+                </div>
+              </div>
+              <div class="flex justify-between items-center pt-2">
+                <span
+                  class="text-body-sm font-body-sm text-on-surface-variant flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >timer</span
+                  >
+                  45m left
+                </span>
+                <button
+                  class="text-secondary font-bold text-label-md flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                >
+                  Resume
+                  <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Two Column Layout: Upcoming & AI Recommendations -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+        <!-- Upcoming Live Sessions -->
+        <section class="lg:col-span-5 space-y-4">
+          <h3 class="text-headline-sm font-headline-sm text-primary-container">
+            Upcoming Live Sessions
+          </h3>
+          <div class="space-y-3">
+            <!-- Session 1 -->
+            <div
+              class="flex items-center gap-4 p-4 bg-surface-container-lowest border border-outline-variant rounded-lg premium-lift"
+            >
+              <div
+                class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container min-w-[64px] h-16 rounded-lg"
+              >
+                <span class="text-label-sm font-bold uppercase">Sep</span>
+                <span class="text-headline-sm font-bold">24</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <h5
+                  class="text-body-md font-bold text-primary-container truncate"
+                >
+                  Wellbore Stability Forum
+                </h5>
+                <p
+                  class="text-label-sm text-on-surface-variant flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[14px]"
+                    >person</span
+                  >
+                  Dr. Elena Vance
+                </p>
+              </div>
+              <div class="text-right">
+                <p class="text-secondary font-bold text-label-sm" id="timer-1">
+                  02:14:05
+                </p>
+                <p
+                  class="text-[10px] text-on-surface-variant uppercase font-bold"
+                >
+                  Starts In
+                </p>
+              </div>
+            </div>
+            <!-- Session 2 -->
+            <div
+              class="flex items-center gap-4 p-4 bg-surface-container-lowest border border-outline-variant rounded-lg premium-lift opacity-80"
+            >
+              <div
+                class="flex flex-col items-center justify-center bg-surface-variant text-on-surface-variant min-w-[64px] h-16 rounded-lg"
+              >
+                <span class="text-label-sm font-bold uppercase">Sep</span>
+                <span class="text-headline-sm font-bold">26</span>
+              </div>
+              <div class="flex-1 min-w-0">
+                <h5
+                  class="text-body-md font-bold text-primary-container truncate"
+                >
+                  Petrophysics Q&A
+                </h5>
+                <p
+                  class="text-label-sm text-on-surface-variant flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[14px]"
+                    >person</span
+                  >
+                  Engr. Ade Ola
+                </p>
+              </div>
+              <div class="text-right">
+                <p class="text-on-surface-variant font-bold text-label-sm">
+                  48:22:10
+                </p>
+                <p
+                  class="text-[10px] text-on-surface-variant uppercase font-bold"
+                >
+                  Starts In
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Recommended for You -->
+        <section class="lg:col-span-7 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3
+              class="text-headline-sm font-headline-sm text-primary-container flex items-center gap-2"
+            >
+              Recommended for You
+              <span
+                class="text-[10px] bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded-full uppercase tracking-tighter"
+                >AI Suggestion</span
+              >
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div
+              class="p-5 border-2 border-outline-variant hover:border-secondary transition-colors cursor-pointer bg-surface-container-lowest rounded-lg group"
+            >
+              <div class="flex justify-between items-start mb-3">
+                <span
+                  class="p-2 bg-secondary-container text-on-secondary-container rounded material-symbols-outlined"
+                  >psychology</span
+                >
+                <span class="text-label-sm text-secondary font-bold"
+                  >Geoscientist Role</span
+                >
+              </div>
+              <h5
+                class="text-body-md font-bold text-primary-container group-hover:text-secondary transition-colors"
+              >
+                Machine Learning in Reservoir Modeling
+              </h5>
+              <p class="mt-2 text-body-sm text-on-surface-variant line-clamp-2">
+                Master the latest predictive algorithms for heterogeneous
+                reservoir systems.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <span
+                  class="text-[11px] font-bold text-on-surface-variant flex items-center gap-1"
+                  ><span class="material-symbols-outlined text-[14px]"
+                    >star</span
+                  >
+                  4.9</span
+                >
+                <span
+                  class="text-[11px] font-bold text-on-surface-variant flex items-center gap-1"
+                  ><span class="material-symbols-outlined text-[14px]"
+                    >group</span
+                  >
+                  1.2k+</span
+                >
+              </div>
+            </div>
+            <div
+              class="p-5 border-2 border-outline-variant hover:border-secondary transition-colors cursor-pointer bg-surface-container-lowest rounded-lg group"
+            >
+              <div class="flex justify-between items-start mb-3">
+                <span
+                  class="p-2 bg-secondary-container text-on-secondary-container rounded material-symbols-outlined"
+                  >analytics</span
+                >
+                <span class="text-label-sm text-secondary font-bold"
+                  >Engineer Role</span
+                >
+              </div>
+              <h5
+                class="text-body-md font-bold text-primary-container group-hover:text-secondary transition-colors"
+              >
+                Advanced Enhanced Oil Recovery (EOR)
+              </h5>
+              <p class="mt-2 text-body-sm text-on-surface-variant line-clamp-2">
+                Strategic optimization of thermal and chemical injection
+                workflows.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <span
+                  class="text-[11px] font-bold text-on-surface-variant flex items-center gap-1"
+                  ><span class="material-symbols-outlined text-[14px]"
+                    >star</span
+                  >
+                  4.8</span
+                >
+                <span
+                  class="text-[11px] font-bold text-on-surface-variant flex items-center gap-1"
+                  ><span class="material-symbols-outlined text-[14px]"
+                    >group</span
+                  >
+                  850+</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- BottomNavBar -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface dark:bg-inverse-surface shadow-lg md:hidden"
+    >
+      <a
+        class="flex flex-col items-center justify-center bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-secondary-fixed rounded-full px-4 py-1 scale-90 transition-all duration-200"
+        href="#"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >home</span
+        >
+        <span class="text-label-sm font-label-sm">Home</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed"
+        href="#"
+      >
+        <span class="material-symbols-outlined">school</span>
+        <span class="text-label-sm font-label-sm">Catalog</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed"
+        href="#"
+      >
+        <span class="material-symbols-outlined">menu_book</span>
+        <span class="text-label-sm font-label-sm">My Learning</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed"
+        href="#"
+      >
+        <span class="material-symbols-outlined">analytics</span>
+        <span class="text-label-sm font-label-sm">Insights</span>
+      </a>
+    </nav>
+    <script>
+      // Simple countdown timer logic for demonstration
+      function updateTimer() {
+        const timerElement = document.getElementById("timer-1");
+        if (!timerElement) return;
+
+        let timeParts = timerElement.innerText.split(":");
+        let h = parseInt(timeParts[0]);
+        let m = parseInt(timeParts[1]);
+        let s = parseInt(timeParts[2]);
+
+        s--;
+        if (s < 0) {
+          s = 59;
+          m--;
+          if (m < 0) {
+            m = 59;
+            h--;
+          }
+        }
+
+        timerElement.innerText =
+          String(h).padStart(2, "0") +
+          ":" +
+          String(m).padStart(2, "0") +
+          ":" +
+          String(s).padStart(2, "0");
+      }
+
+      setInterval(updateTimer, 1000);
+
+      // Hover interaction for cards
+      document.querySelectorAll(".premium-lift").forEach((card) => {
+        card.addEventListener("mouseenter", () => {
+          card.style.transform = "translateY(-4px)";
+          card.style.transition =
+            "transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)";
+        });
+        card.addEventListener("mouseleave", () => {
+          card.style.transform = "translateY(0)";
+        });
+      });
+    </script>
+  </body>
+</html>

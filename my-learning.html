@@ -1,0 +1,690 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Danvic Petroleum | Learning Experience</title>
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e5e2e1",
+              background: "#fcf9f8",
+              "surface-container-highest": "#e5e2e1",
+              outline: "#72796e",
+              "on-secondary-fixed": "#002202",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#313030",
+              "surface-tint": "#3c6936",
+              "surface-container-high": "#eae7e7",
+              primary: "#002402",
+              "primary-fixed": "#bcf0b0",
+              "primary-container": "#0e3b0e",
+              surface: "#fcf9f8",
+              "on-background": "#1c1b1b",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#a1d496",
+              "on-tertiary-container": "#c59300",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f6f3f2",
+              "on-tertiary-fixed-variant": "#5c4300",
+              "on-error": "#ffffff",
+              "tertiary-container": "#433000",
+              "on-primary-container": "#77a76e",
+              "secondary-container": "#aff4a3",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed-variant": "#125215",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#245021",
+              "outline-variant": "#c2c9bc",
+              "tertiary-fixed-dim": "#f6be39",
+              "on-surface": "#1c1b1b",
+              "primary-fixed-dim": "#a1d496",
+              "on-secondary": "#ffffff",
+              tertiary: "#291c00",
+              "secondary-fixed-dim": "#94d78a",
+              "on-primary-fixed": "#002202",
+              "on-secondary-container": "#347130",
+              "tertiary-fixed": "#ffdfa0",
+              error: "#ba1a1a",
+              "secondary-fixed": "#aff4a3",
+              "error-container": "#ffdad6",
+              "on-primary": "#ffffff",
+              secondary: "#2e6b2b",
+              "on-surface-variant": "#42493f",
+              "surface-container": "#f0eded",
+              "on-tertiary-fixed": "#261a00",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "stack-sm": "0.5rem",
+              "stack-md": "1rem",
+              "stack-xs": "0.25rem",
+              "stack-xl": "4rem",
+              "margin-mobile": "1rem",
+              "container-max": "1280px",
+              gutter: "1.5rem",
+              "stack-lg": "2rem",
+              "margin-desktop": "2rem",
+            },
+            fontFamily: {
+              "body-sm": ["Inter"],
+              "headline-xl": ["Manrope"],
+              "label-md": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-md": ["Manrope"],
+              "headline-lg": ["Manrope"],
+              "body-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Manrope"],
+              "headline-sm": ["Manrope"],
+            },
+            fontSize: {
+              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "headline-xl": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      body {
+        background-color: #fcf9f8;
+        color: #1c1b1b;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f6f3f2;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #c2c9bc;
+        border-radius: 10px;
+      }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(8px);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-body-md overflow-x-hidden">
+    <!-- TopAppBar -->
+    <header
+      class="flex justify-between items-center px-margin-mobile h-16 w-full fixed top-0 z-50 bg-surface border-b border-outline-variant"
+    >
+      <div class="flex items-center gap-4">
+        <h1
+          class="text-headline-sm font-headline-sm font-bold text-primary-container"
+        >
+          DANVIC PETROLEUM
+        </h1>
+      </div>
+      <div>
+        <nav class="hidden md:flex gap-8">
+          <a
+            class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md"
+            href="catalog.html"
+            >Catalog</a
+          >
+          <a
+            class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+            href="dashboard.html"
+            >Dashboard</a
+          >
+          <a
+            class="text-primary dark:text-primary-fixed-dim font-bold text-label-md transition-all active:scale-95"
+            href="my-learning.html"
+            >My Learning</a
+          >
+        </nav>
+      </div>
+      <div class="flex items-center gap-4">
+        <button
+          id="menuBtn"
+          class="p-2 hover:bg-surface-variant rounded-full transition-colors active:scale-95 md:hidden"
+        >
+          <span class="material-symbols-outlined text-primary-container"
+            >menu</span
+          >
+        </button>
+        <div
+          class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant"
+        >
+          <img
+            class="w-full h-full object-cover"
+            data-alt="A professional headshot of a senior geoscientist in a corporate setting, looking confident and expert. The lighting is soft and high-key, emphasizing a clean, modern aesthetic with a palette of whites and deep energy greens in the background. The style is sharp and corporate, reflecting technical intelligence."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF-z5pYzi5GJ_w8mjlhtQJFiAVdxsrCmeEjzeT2iNp2-rR9HVThDI7LDPCbD1tFAUhKjzDWHQ_EiA1JlliuxgFT3fjB8_BSrIBBdgxxKvvqR_O-dXL9pIdKEWZZ18elXd1Krme7E3EFf0_5q7MzeLn0AZ7EWOpeXXQPjiMt1bRrIF8kHOuU-ueS2koJCqFePtDrXqG2_tFU5DMWfur26JyOQlFaaUqobavCuBs69rRE5GfL_biTUJAQsacflKpFl06dEEuzY5iswd8"
+          />
+        </div>
+      </div>
+    </header>
+    <main
+      class="pt-24 pb-20 px-margin-mobile md:px-margin-desktop max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter"
+    >
+      <!-- Left Column: Video & Lesson Info (8 Columns) -->
+      <div class="lg:col-span-8 flex flex-col gap-stack-lg">
+        <!-- Professional Video Player (16:9) -->
+
+        <figure>
+          <video
+            class="w-full max-w-[1000px] max-h-[550px] rounded-lg shadow-lg"
+            controls
+            loop
+          >
+            <source src="Images/first.mp4" type="video/mp4" />
+          </video>
+        </figure>
+
+        <!-- Lesson Header & Nav -->
+        <div class="flex flex-col gap-stack-md">
+          <div class="flex items-center gap-2">
+            <span
+              class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm font-label-sm"
+              >Module 4: Reservoir Dynamics</span
+            >
+          </div>
+          <div class="flex justify-between items-start">
+            <h2 class="text-headline-lg font-headline-lg text-on-background">
+              4.2 Analysis of Seismic Inversion Profiles
+            </h2>
+            <div class="flex gap-2">
+              <button
+                class="p-2 border border-outline-variant hover:bg-surface-variant transition-colors rounded"
+              >
+                <span class="material-symbols-outlined">bookmark</span>
+              </button>
+              <button
+                class="p-2 border border-outline-variant hover:bg-surface-variant transition-colors rounded"
+              >
+                <span class="material-symbols-outlined">share</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Tabs Section -->
+        <div
+          class="bg-surface-container-low border border-outline-variant rounded shadow-sm overflow-hidden"
+        >
+          <div class="flex border-b border-outline-variant">
+            <button
+              class="flex-1 py-4 text-label-md font-label-md border-b-2 border-primary-container bg-surface-container-lowest text-primary"
+              id="tab-notes"
+            >
+              Notes
+            </button>
+            <button
+              class="flex-1 py-4 text-label-md font-label-md border-b-2 border-transparent text-on-surface-variant hover:bg-surface-variant"
+              id="tab-downloads"
+            >
+              Downloads
+            </button>
+            <button
+              class="flex-1 py-4 text-label-md font-label-md border-b-2 border-transparent text-on-surface-variant hover:bg-surface-variant"
+              id="tab-discussion"
+            >
+              Discussion
+            </button>
+          </div>
+          <div class="p-stack-lg min-h-[300px]">
+            <!-- Content Placeholder for Notes -->
+            <div class="space-y-4">
+              <div class="flex justify-between items-center">
+                <h3 class="text-headline-sm font-headline-sm text-primary">
+                  Lesson Summary
+                </h3>
+                <button
+                  class="text-primary-container flex items-center gap-2 text-label-md font-label-md"
+                >
+                  <span class="material-symbols-outlined text-sm">edit</span>
+                  Write Note
+                </button>
+              </div>
+              <p
+                class="text-body-md font-body-md text-on-surface-variant leading-relaxed"
+              >
+                This lesson explores the practical application of seismic
+                inversion profiles in characterizing reservoir lithology. Key
+                takeaways include the distinction between acoustic and elastic
+                impedance and how these parameters correlate with porosity in
+                high-pressure carbonate reservoirs found in the Niger Delta
+                region.
+              </p>
+              <ul class="space-y-3 mt-4">
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary-fixed-variant mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-body-md font-body-md"
+                    >Understanding Waveform Decomposition</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary-fixed-variant mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-body-md font-body-md"
+                    >Identifying Gas-Effect via Low Acoustic Impedance</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary-fixed-variant mt-1"
+                    >check_circle</span
+                  >
+                  <span class="text-body-md font-body-md"
+                    >Advanced Stratigraphic Correlation Techniques</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Lesson Navigation -->
+        <div class="flex justify-between items-center py-stack-md mt-stack-md">
+          <button
+            class="flex items-center gap-2 text-on-surface-variant hover:text-primary-container font-label-md text-label-md group transition-all"
+          >
+            <span
+              class="material-symbols-outlined group-hover:-translate-x-1 transition-transform"
+              >arrow_back</span
+            >
+            <span>4.1 Introduction to Seismology</span>
+          </button>
+          <button
+            class="flex items-center gap-2 bg-primary-container text-white px-6 py-3 rounded hover:bg-primary transition-all font-label-md text-label-md group"
+          >
+            <span>4.3 Vertical Seismic Profiling</span>
+            <span
+              class="material-symbols-outlined group-hover:translate-x-1 transition-transform"
+              >arrow_forward</span
+            >
+          </button>
+        </div>
+      </div>
+      <!-- Right Column: Sidebar (4 Columns) -->
+      <aside class="lg:col-span-4 flex flex-col gap-stack-lg">
+        <!-- Progress Tracker -->
+        <div
+          class="bg-surface-container-lowest p-stack-md border border-outline-variant rounded shadow-sm"
+        >
+          <h3
+            class="text-label-md font-label-md text-on-surface-variant uppercase tracking-widest mb-stack-md"
+          >
+            Course Progress
+          </h3>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-headline-sm font-headline-sm text-primary"
+              >64% Complete</span
+            >
+            <span class="text-label-sm font-label-sm text-on-surface-variant"
+              >14/22 Lessons</span
+            >
+          </div>
+          <div
+            class="h-2 w-full bg-surface-variant rounded-full overflow-hidden"
+          >
+            <div class="h-full bg-secondary w-[64%] rounded-full"></div>
+          </div>
+        </div>
+        <!-- Course Playlist / Catalog -->
+        <div
+          class="bg-surface-container-lowest border border-outline-variant rounded shadow-sm flex flex-col h-fit"
+        >
+          <div
+            class="p-4 border-b border-outline-variant bg-surface-container-low"
+          >
+            <h3 class="font-headline-sm text-headline-sm">Course Content</h3>
+          </div>
+          <div class="custom-scrollbar max-h-[500px] overflow-y-auto">
+            <!-- Module Item -->
+            <div
+              class="p-4 border-b border-outline-variant bg-surface-container-high/30"
+            >
+              <p
+                class="text-label-sm font-label-sm font-bold text-on-surface-variant mb-2"
+              >
+                MODULE 4: RESERVOIR DYNAMICS
+              </p>
+              <div class="space-y-1">
+                <a
+                  class="flex items-center gap-3 p-3 rounded hover:bg-white transition-colors"
+                  href="#"
+                >
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >check_circle</span
+                  >
+                  <div class="flex-1">
+                    <p class="text-body-sm font-body-sm">
+                      4.1 Introduction to Seismology
+                    </p>
+                    <p
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                    >
+                      12:30
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex items-center gap-3 p-3 rounded bg-primary-container text-white shadow-md"
+                  href="#"
+                >
+                  <span class="material-symbols-outlined text-secondary-fixed"
+                    >play_circle</span
+                  >
+                  <div class="flex-1">
+                    <p class="text-body-sm font-body-sm font-bold">
+                      4.2 Analysis of Seismic Inversion
+                    </p>
+                    <p class="text-label-sm font-label-sm text-primary-fixed">
+                      NOW PLAYING
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex items-center gap-3 p-3 rounded hover:bg-white transition-colors opacity-70"
+                  href="#"
+                >
+                  <span class="material-symbols-outlined"
+                    >radio_button_unchecked</span
+                  >
+                  <div class="flex-1">
+                    <p class="text-body-sm font-body-sm">
+                      4.3 Vertical Seismic Profiling
+                    </p>
+                    <p
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                    >
+                      15:10
+                    </p>
+                  </div>
+                </a>
+                <a
+                  class="flex items-center gap-3 p-3 rounded hover:bg-white transition-colors opacity-70"
+                  href="#"
+                >
+                  <span class="material-symbols-outlined"
+                    >radio_button_unchecked</span
+                  >
+                  <div class="flex-1">
+                    <p class="text-body-sm font-body-sm">
+                      4.4 Module 4 Assessment
+                    </p>
+                    <p
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                    >
+                      Quiz • 20 mins
+                    </p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Instructor Mini Card -->
+        <div
+          class="bg-surface-container-lowest p-stack-md border-t-4 border-primary-container rounded shadow-sm flex gap-4 items-center"
+        >
+          <img
+            class="w-16 h-16 rounded-full object-cover"
+            data-alt="A portrait of a distinguished African professor of petroleum engineering, wearing professional business attire. He is smiling warmly in a bright, modern university office. The lighting is crisp and academic, using a professional corporate palette of whites, grays, and deep greens."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5n8UJYNgre5E_rO-sF81YQvWTmgnC4Dx5v8ibWGnt5jsZV_aOFDzlPQajOeoh_3sBTnEx8HFHfSJf-PLD9-iTVYzokRAOkY_asbxBiT-ob54eTONIcesmYjBCM0yhFi3N_bdULYufSUpm-IGR1SQNWziRhNA9lG-g-l05mI31YTQaQR8GHsgi4tycwjELlGf28K8THc-cmvRjLJW7ZmftDH3SlpQiKjsO018F_MURk4-e5y2M4wIS92AXQ6cVZrhXhg8EtPaC55Wv"
+          />
+          <div>
+            <h4 class="text-body-md font-body-md font-bold">
+              Dr. Emmanuel Danvic
+            </h4>
+            <p class="text-label-sm font-label-sm text-on-surface-variant">
+              Chief Technical Advisor
+            </p>
+            <button
+              class="mt-2 text-primary-container text-label-md font-label-md hover:underline"
+            >
+              View Profile
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <!-- AI Tutor Chatbot Bubble -->
+    <div class="fixed bottom-6 right-6 z-[300] flex flex-col items-end">
+      <div
+        class="hidden w-80 h-96 bg-surface-container-lowest border border-outline-variant shadow-2xl rounded-xl mb-4 overflow-hidden flex flex-col transform transition-all duration-300 scale-90 opacity-0 origin-bottom-right"
+        id="ai-chat-window"
+      >
+        <div
+          class="bg-primary-container p-4 text-white flex justify-between items-center"
+        >
+          <div class="flex items-center gap-2">
+            <span
+              class="material-symbols-outlined"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >smart_toy</span
+            >
+            <span class="text-label-md font-label-md">Danvic AI Tutor</span>
+          </div>
+          <button
+            class="material-symbols-outlined text-lg"
+            onclick="toggleChat()"
+          >
+            close
+          </button>
+        </div>
+        <div
+          class="flex-1 p-4 overflow-y-auto flex flex-col gap-4 custom-scrollbar"
+        >
+          <div
+            class="bg-surface-container-low p-3 rounded-lg rounded-tl-none text-body-sm font-body-sm self-start max-w-[85%]"
+          >
+            Hello! I'm your AI technical assistant. Having trouble with seismic
+            inversion profiles?
+          </div>
+          <div
+            class="bg-primary-container text-white p-3 rounded-lg rounded-tr-none text-body-sm font-body-sm self-end max-w-[85%]"
+          >
+            What is the difference between acoustic and elastic impedance?
+          </div>
+        </div>
+        <div class="p-3 border-t border-outline-variant flex gap-2">
+          <input
+            class="flex-1 text-body-sm p-2 rounded border border-outline-variant focus:border-secondary outline-none"
+            placeholder="Ask a question..."
+            type="text"
+          />
+          <button class="bg-secondary p-2 text-white rounded">
+            <span class="material-symbols-outlined">send</span>
+          </button>
+        </div>
+      </div>
+      <button
+        class="w-16 h-16 bg-primary-container text-white rounded-full shadow-lg flex items-center justify-center hover:bg-primary transition-all active:scale-95 group"
+        onclick="toggleChat()"
+      >
+        <span
+          class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform"
+          >smart_toy</span
+        >
+        <div
+          class="absolute -top-1 -right-1 w-5 h-5 bg-tertiary-fixed-dim rounded-full border-2 border-white flex items-center justify-center"
+        >
+          <span
+            class="w-2 h-2 bg-tertiary-container rounded-full animate-ping"
+          ></span>
+        </div>
+      </button>
+    </div>
+    <!-- Bottom Navigation (Mobile Only) -->
+    <nav
+      class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface border-t border-outline-variant shadow-lg"
+    >
+      <button
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-label-sm font-label-sm">Home</span>
+      </button>
+      <button
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">school</span>
+        <span class="text-label-sm font-label-sm">Catalog</span>
+      </button>
+      <button
+        class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >menu_book</span
+        >
+        <span class="text-label-sm font-label-sm">Learning</span>
+      </button>
+      <button
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">analytics</span>
+        <span class="text-label-sm font-label-sm">Insights</span>
+      </button>
+    </nav>
+    <script>
+      // Navigation Toggle Logic
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close when clicking outside
+      document.addEventListener("click", (e) => {
+        if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+          mobileMenu.classList.add("hidden");
+        }
+      });
+
+      function toggleChat() {
+        const chat = document.getElementById("ai-chat-window");
+        if (chat.classList.contains("hidden")) {
+          chat.classList.remove("hidden");
+          setTimeout(() => {
+            chat.classList.remove("scale-90", "opacity-0");
+            chat.classList.add("scale-100", "opacity-100");
+          }, 10);
+        } else {
+          chat.classList.remove("scale-100", "opacity-100");
+          chat.classList.add("scale-90", "opacity-0");
+          setTimeout(() => {
+            chat.classList.add("hidden");
+          }, 300);
+        }
+      }
+
+      // Tab Switching Logic (Mock)
+      const tabs = ["notes", "downloads", "discussion"];
+      tabs.forEach((tab) => {
+        const btn = document.getElementById("tab-" + tab);
+        btn.addEventListener("click", () => {
+          tabs.forEach((t) => {
+            const b = document.getElementById("tab-" + t);
+            b.classList.remove(
+              "border-primary-container",
+              "bg-surface-container-lowest",
+              "text-primary",
+            );
+            b.classList.add("border-transparent", "text-on-surface-variant");
+          });
+          btn.classList.add(
+            "border-primary-container",
+            "bg-surface-container-lowest",
+            "text-primary",
+          );
+          btn.classList.remove("border-transparent", "text-on-surface-variant");
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1027 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Danvic Knowledge Platform | Energy Training Africa</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .premium-shadow {
+        box-shadow: 0 10px 30px -10px rgba(14, 59, 14, 0.08);
+      }
+      .glass-effect {
+        backdrop-filter: blur(8px);
+        background: rgba(255, 255, 255, 0.85);
+      }
+      .course-card-hover {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      .course-card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px -12px rgba(14, 59, 14, 0.12);
+      }
+      .bento-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 24px;
+      }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e5e2e1",
+              background: "#fcf9f8",
+              "surface-container-highest": "#e5e2e1",
+              outline: "#72796e",
+              "on-secondary-fixed": "#002202",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#313030",
+              "surface-tint": "#3c6936",
+              "surface-container-high": "#eae7e7",
+              primary: "#002402",
+              "primary-fixed": "#bcf0b0",
+              "primary-container": "#0e3b0e",
+              surface: "#fcf9f8",
+              "on-background": "#1c1b1b",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#a1d496",
+              "on-tertiary-container": "#c59300",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f6f3f2",
+              "on-tertiary-fixed-variant": "#5c4300",
+              "on-error": "#ffffff",
+              "tertiary-container": "#433000",
+              "on-primary-container": "#77a76e",
+              "secondary-container": "#aff4a3",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed-variant": "#125215",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#245021",
+              "outline-variant": "#c2c9bc",
+              "tertiary-fixed-dim": "#f6be39",
+              "on-surface": "#1c1b1b",
+              "primary-fixed-dim": "#a1d496",
+              "on-secondary": "#ffffff",
+              tertiary: "#291c00",
+              "secondary-fixed-dim": "#94d78a",
+              "on-primary-fixed": "#002202",
+              "on-secondary-container": "#347130",
+              "tertiary-fixed": "#ffdfa0",
+              error: "#ba1a1a",
+              "secondary-fixed": "#aff4a3",
+              "error-container": "#ffdad6",
+              "on-primary": "#ffffff",
+              secondary: "#2e6b2b",
+              "on-surface-variant": "#42493f",
+              "surface-container": "#f0eded",
+              "on-tertiary-fixed": "#261a00",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "stack-sm": "0.5rem",
+              "stack-md": "1rem",
+              "stack-xs": "0.25rem",
+              "stack-xl": "4rem",
+              "margin-mobile": "1rem",
+              "container-max": "1280px",
+              gutter: "1.5rem",
+              "stack-lg": "2rem",
+              "margin-desktop": "2rem",
+            },
+            fontFamily: {
+              "body-sm": ["Inter"],
+              "headline-xl": ["Manrope"],
+              "label-md": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-md": ["Manrope"],
+              "headline-lg": ["Manrope"],
+              "body-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Manrope"],
+              "headline-sm": ["Manrope"],
+            },
+            fontSize: {
+              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "headline-xl": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-background text-on-background font-body-md">
+    <!-- TopAppBar -->
+    <header
+      class="flex justify-between items-center px-margin-mobile h-16 w-full fixed top-0 z-50 bg-surface border-b border-outline-variant md:px-margin-desktop"
+    >
+      <div class="flex items-center gap-4">
+        <img
+          alt="DANVIC PETROLEUM Logo"
+          class="h-10 object-contain"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8nUiTkuLs4JKJCgsd0mSUT1W2LqaYlfXOdqTCndiXrpFUGFhTG2pFydBAr8f3pZdQ4VZH0sXZZ5tyu6S2EzLdxhW11x8ob1cKbRmW4DiI3PgOKD_3Rj2j5JR7uCQmEpDTRGRxil9oFjWVuXESSQDTMncZc-KedcoKaMRQmGwkFEbEpNqphlZ4sbzUjCGggqNFXL8LXAVDUc1SjJb1noi_6TPqBB2CBAOHMsIUq57HAH4Z90taHrdkLA3cPKLhGYcDJ0HCVRhK4mGI"
+        />
+      </div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a
+          class="text-label-md font-label-md text-primary font-bold"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="catalog.html"
+          >Catalog</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="dashboard.html"
+          >Dashboard</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="my-learning.html"
+          >My Learning</a
+        >
+      </nav>
+      <div class="flex items-center gap-4">
+        <button
+          class="p-2 hover:bg-surface-variant rounded-full transition-colors active:scale-95 md:hidden"
+        >
+          <span class="material-symbols-outlined text-primary-container"
+            >menu</span
+          >
+        </button>
+        <button
+          class="hidden md:block px-6 py-2 bg-primary-container text-white font-label-md text-label-md rounded hover:opacity-90 transition-opacity"
+        >
+          Start Learning
+        </button>
+        <div
+          class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center cursor-pointer border border-outline-variant overflow-hidden"
+        >
+          <span
+            class="material-symbols-outlined text-on-surface-variant"
+            data-icon="person"
+            >person</span
+          >
+        </div>
+      </div>
+    </header>
+    <main class="pt-16">
+      <!-- Hero Section -->
+      <section
+        class="relative min-h-[80vh] flex items-center bg-primary-container overflow-hidden"
+      >
+        <div class="absolute inset-0 opacity-20">
+          <div
+            class="w-full h-full bg-cover bg-center"
+            data-alt="A cinematic, wide-angle shot of an offshore oil rig operating during a golden hour sunset, with the warm orange sky reflecting on the deep green Atlantic waters. The scene captures the high-tech engineering of the energy sector in Africa, emphasizing authority, precision, and industrial might. The lighting is dramatic, highlighting the structural details of the platform against the serene horizon."
+            style="
+              background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCTiRqmo_O1V0pkxLHh5rsIFZoKZ3oV9_q2teKzpvSt6c7HYLtLBUyeFqPJPYFXGjjyMHjBWVcNYtXRl-jO_iHNk-LIp1bM1osHQCJaFWGIsPXPcw2KwD79alPKasHpJ9sKnkEZ1_mkcldF7iMRFqF2mdkhw6ylEyUrLGdPdFSI53kKT7XlnxtIM0KuyM_ZBpX0iPP-fwNbRSLGLgBxyWor2M124C0acoPTpEkZzk69Fd0LGSdcnpsVRZhqp-hAI7_DJdbI3MLhD7MD&quot;);
+            "
+          ></div>
+        </div>
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary-container/80 to-transparent"
+        ></div>
+        <div
+          class="container mx-auto px-margin-mobile md:px-margin-desktop relative z-10 grid md:grid-cols-2 gap-12 items-center"
+        >
+          <div class="space-y-6">
+            <span
+              class="inline-block py-1 px-4 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded-full"
+            >
+              Empowering Africa's Energy Workforce
+            </span>
+            <h1
+              class="text-white font-headline-xl text-headline-xl md:text-[56px] leading-tight"
+            >
+              Build Energy Expertise. Anywhere in Africa.
+            </h1>
+            <p
+              class="text-on-primary-container font-body-lg text-body-lg max-w-lg"
+            >
+              Industry-recognized petroleum, geoscience, engineering and HSE
+              training delivered online. Designed for the next generation of
+              energy leaders.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 pt-4">
+              <button
+                class="px-8 py-4 bg-secondary text-on-secondary font-label-md text-label-md rounded-lg flex items-center justify-center gap-2 hover:translate-y-[-2px] transition-all"
+              >
+                Explore All Courses
+                <span
+                  class="material-symbols-outlined"
+                  data-icon="arrow_forward"
+                  >arrow_forward</span
+                >
+              </button>
+              <button
+                class="px-8 py-4 bg-white/10 text-white border border-white/20 font-label-md text-label-md rounded-lg flex items-center justify-center gap-2 hover:bg-white/20 transition-all"
+              >
+                Corporate Inquiry
+              </button>
+            </div>
+          </div>
+          <div class="hidden md:block">
+            <div
+              class="bg-surface-container-lowest/10 backdrop-blur-md p-8 rounded-xl border border-white/20 premium-shadow"
+            >
+              <div class="grid grid-cols-2 gap-8">
+                <div class="text-center">
+                  <div
+                    class="text-primary-fixed font-headline-lg text-headline-lg"
+                  >
+                    20+
+                  </div>
+                  <div
+                    class="text-on-primary-container font-label-md text-label-md uppercase tracking-wider"
+                  >
+                    Years Experience
+                  </div>
+                </div>
+                <div class="text-center">
+                  <div
+                    class="text-primary-fixed font-headline-lg text-headline-lg"
+                  >
+                    2000+
+                  </div>
+                  <div
+                    class="text-on-primary-container font-label-md text-label-md uppercase tracking-wider"
+                  >
+                    Professionals Trained
+                  </div>
+                </div>
+                <div class="text-center">
+                  <div
+                    class="text-primary-fixed font-headline-lg text-headline-lg"
+                  >
+                    50+
+                  </div>
+                  <div
+                    class="text-on-primary-container font-label-md text-label-md uppercase tracking-wider"
+                  >
+                    Course Modules
+                  </div>
+                </div>
+                <div class="text-center">
+                  <div
+                    class="text-primary-fixed font-headline-lg text-headline-lg"
+                  >
+                    15+
+                  </div>
+                  <div
+                    class="text-on-primary-container font-label-md text-label-md uppercase tracking-wider"
+                  >
+                    African Nations
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Why Danvic Bento Grid -->
+      <section class="py-stack-xl bg-surface">
+        <div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+          <div class="max-w-3xl mb-12">
+            <h2
+              class="font-headline-lg text-headline-lg text-primary-container mb-4"
+            >
+              Why Global Professionals Choose Danvic
+            </h2>
+            <p class="text-on-surface-variant text-body-md font-body-md">
+              We bridge the gap between academic theory and industry practice
+              through deep technical immersion.
+            </p>
+          </div>
+          <div class="bento-grid">
+            <!-- Experience Card -->
+            <div
+              class="col-span-12 md:col-span-8 bg-white p-10 rounded-xl border border-outline-variant premium-shadow flex flex-col md:flex-row gap-8 items-center"
+            >
+              <div class="flex-1">
+                <div
+                  class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center mb-6"
+                >
+                  <span
+                    class="material-symbols-outlined text-on-secondary-container"
+                    data-icon="history_edu"
+                    >history_edu</span
+                  >
+                </div>
+                <h3
+                  class="text-headline-md font-headline-md text-primary-container mb-3"
+                >
+                  Two Decades of Excellence
+                </h3>
+                <p class="text-on-surface-variant font-body-md">
+                  Since 2004, Danvic Petroleum has been at the forefront of
+                  subsurface and energy technical training, consulting for
+                  Africa's largest national oil companies.
+                </p>
+              </div>
+              <div
+                class="w-full md:w-64 h-48 rounded-lg overflow-hidden bg-surface-container"
+              >
+                <div
+                  class="w-full h-full bg-cover bg-center"
+                  data-alt="A professional group portrait of diverse geoscientists and engineers in a high-tech corporate training room, reviewing complex seismic data on multiple monitors. The lighting is bright and clean, emphasizing a corporate light-mode atmosphere. The style is professional and authoritative, using a palette of deep greens and soft grays."
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCiEIFkf8owN57X5rYOvIeJ1ole6MOdGQvq5ACR1WPeVqaKepeo2gc9RKI2tLgKw7hQj7rkksM6HxmXOwRSU8WvxwKtOi_kEzbY3UPEZZANj4PTJMQYiTqq0X2jcjkTCxwXY9b8Mj64Pw_rnMqO2cI6IkdA6f8spyKRwzEh-ZZv-kIPR2kxqIQ51qXrED4LA8MtJJj0GiKQUZ7GG00I4HvlmbXTJOvvS-1WuRYITPvrGcM1LkPHaK3GS2XyeZ6XMvsOIVCoX0M6veCM&quot;);
+                  "
+                ></div>
+              </div>
+            </div>
+            <!-- Small Card 1 -->
+            <div
+              class="col-span-12 md:col-span-4 bg-primary text-white p-10 rounded-xl premium-shadow"
+            >
+              <div
+                class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center mb-6"
+              >
+                <span
+                  class="material-symbols-outlined text-secondary-fixed"
+                  data-icon="verified_user"
+                  >verified_user</span
+                >
+              </div>
+              <h3 class="text-headline-sm font-headline-sm mb-3">
+                Global Accreditation
+              </h3>
+              <p class="text-on-primary-container font-body-sm">
+                Our certifications are recognized by major IOCs and regulatory
+                bodies across the continent.
+              </p>
+            </div>
+            <!-- Small Card 2 -->
+            <div
+              class="col-span-12 md:col-span-4 bg-surface-container-low p-10 rounded-xl border border-outline-variant"
+            >
+              <div
+                class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center mb-6"
+              >
+                <span
+                  class="material-symbols-outlined text-on-primary-container"
+                  data-icon="diversity_3"
+                  >diversity_3</span
+                >
+              </div>
+              <h3
+                class="text-headline-sm font-headline-sm text-primary-container mb-3"
+              >
+                Vibrant Alumni Network
+              </h3>
+              <p class="text-on-surface-variant font-body-sm">
+                Connect with over 2,000 alumni working in leading energy firms
+                worldwide.
+              </p>
+            </div>
+            <!-- Medium Card -->
+            <div
+              class="col-span-12 md:col-span-8 bg-white p-10 rounded-xl border border-outline-variant flex flex-col md:flex-row gap-8 items-center"
+            >
+              <div
+                class="w-full md:w-64 h-48 rounded-lg overflow-hidden order-last md:order-first"
+              >
+                <div
+                  class="w-full h-full bg-cover bg-center"
+                  data-alt="A close-up of a modern laptop screen displaying a 3D reservoir model with intricate pressure and temperature heatmaps. The surrounding environment is a clean, minimalist desk with a cup of coffee and a notebook, suggesting a focused learning atmosphere. High-end, precise technical UI elements are visible on the screen."
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDQae4uXZ425fe8lnO9ZBDFP-8KhisE3qwOebxwXpRkssZiHtOl-ON1C8OpahNx-BqJPWiUsdt8xyEh7f1cv6JlW3zuAhvdLiPHcewztjf0GA2qf9sDQ_2HHuFNRcu6US6pdlyWRLPhUPLeDhbJ9T_U8EX9jlOH8rezauWxTrvixauYeBcoX1W2IvIRLgbl6Nf-AuGbyI0cJ9YBDj5lYnjEEKmL3jqpx2ra6UsCsVrwCxdkc04qpaUSON8pyra_flSGUumi5CPDksj5&quot;);
+                  "
+                ></div>
+              </div>
+              <div class="flex-1">
+                <div
+                  class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center mb-6"
+                >
+                  <span
+                    class="material-symbols-outlined text-on-secondary-container"
+                    data-icon="cast_for_education"
+                    >cast_for_education</span
+                  >
+                </div>
+                <h3
+                  class="text-headline-md font-headline-md text-primary-container mb-3"
+                >
+                  Hybrid Learning Delivery
+                </h3>
+                <p class="text-on-surface-variant font-body-md">
+                  Expert-led sessions delivered via our proprietary online
+                  platform, combining live webinars with self-paced deep dives.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Courses Section -->
+      <section class="py-stack-xl bg-surface-container-low">
+        <div class="container mx-auto px-margin-mobile md:px-margin-desktop">
+          <div class="flex justify-between items-end mb-12">
+            <div class="max-w-2xl">
+              <h2
+                class="font-headline-lg text-headline-lg text-primary-container mb-4"
+              >
+                Featured Training Modules
+              </h2>
+              <p class="text-on-surface-variant font-body-md">
+                Curated courses led by PhD-level instructors and veteran
+                industry consultants.
+              </p>
+            </div>
+            <a
+              class="hidden md:flex items-center gap-2 text-primary font-label-md text-label-md group"
+              href="#"
+            >
+              View All Courses
+              <span
+                class="material-symbols-outlined group-hover:translate-x-1 transition-transform"
+                data-icon="chevron_right"
+                >chevron_right</span
+              >
+            </a>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <!-- Course Card 1 -->
+            <div
+              class="course-card-hover bg-white rounded-lg border border-outline-variant overflow-hidden flex flex-col"
+            >
+              <div class="h-48 relative">
+                <div
+                  class="w-full h-full bg-cover bg-center"
+                  data-alt="A top-down view of a workstation featuring high-resolution geological maps, a compass, and a digital tablet showing seismic cross-sections. The lighting is cool-toned and professional, indicating a technical workspace. Deep greens and whites dominate the aesthetic, conveying a sense of precision and advanced geoscientific analysis."
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD4sbOgzquxclveqohbFFAEOaQMacWcP0nty_P5A8i7QYDZec6AjMVem6S1dL-wzqwhZt4juv0zDwOVo0FpRNUI6lHWu0kQAZgwQQaIIXSOZfn0yX-tbziYJzYCXqsnudqF7uOwm43gSkM_5jr9GVBrnYZP8tMesqYRi16y9tBQca_iCV7FtYp13wmN2uA07R7W9x9s92H0Sl5kDT7dOBaW44M8_30yIcu68C9Ekj1DTL-h3k3BV4Xae0pLNAtNwyKpn32PW-jD8qcX&quot;);
+                  "
+                ></div>
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="px-3 py-1 bg-primary text-white text-label-sm font-label-sm rounded shadow-sm"
+                    >Subsurface</span
+                  >
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <div class="flex items-center gap-2 mb-3">
+                  <span
+                    class="material-symbols-outlined text-tertiary-fixed-dim text-[18px]"
+                    data-icon="star"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >star</span
+                  >
+                  <span
+                    class="text-label-sm font-label-sm text-on-surface-variant"
+                    >Top Rated Training</span
+                  >
+                </div>
+                <h4
+                  class="text-headline-sm font-headline-sm text-primary-container mb-2"
+                >
+                  Integrated Reservoir Characterization
+                </h4>
+                <p class="text-on-surface-variant font-body-sm mb-6 flex-1">
+                  Master the integration of geological, geophysical, and
+                  petrophysical data for robust modeling.
+                </p>
+                <div
+                  class="border-t border-outline-variant pt-4 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-primary text-[20px]"
+                      data-icon="schedule"
+                      >schedule</span
+                    >
+                    <span
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                      >6 Weeks</span
+                    >
+                  </div>
+                  <div class="flex items-center gap-1">
+                    <span
+                      class="px-2 py-0.5 bg-secondary-container text-on-secondary-container rounded text-[10px] font-bold uppercase"
+                      >CPD Credits</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Course Card 2 -->
+            <div
+              class="course-card-hover bg-white rounded-lg border border-outline-variant overflow-hidden flex flex-col"
+            >
+              <div class="h-48 relative">
+                <div
+                  class="w-full h-full bg-cover bg-center"
+                  data-alt="A macro shot of a complex engineering blueprint overlaying a digital 3D model of a pipeline terminal. The lighting uses sharp highlights and deep shadows to emphasize structural integrity and technical mastery. The palette centers on corporate greens and metallic grays, projecting an image of engineering excellence."
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBAxuZ1UXtpFegapz1nFAOOXB9qQGNbgqF05uk3I3uUihVTeZ6PYvgO8KkxcP3FHdEy7eulCCqg-1Qcx0pTl8aN75rhWtKku5ZdzH6-qZqibQQYAg4X-xkwDQmRXM0poTQD8qrO76Z3g-F32e8aWq1DNkokAZmk67oqtDKxe1kYckN1GMp44Zsc2E5aY2nLhltpuBtoRdmh2IrS97mM-QFSJ326Kg6hSjvF1Bww4_DVklsi96PeRqpHXvVI-vwT89EDLAGVIBTpHMIl&quot;);
+                  "
+                ></div>
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="px-3 py-1 bg-secondary text-white text-label-sm font-label-sm rounded shadow-sm"
+                    >Engineering</span
+                  >
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <div class="flex items-center gap-2 mb-3">
+                  <span
+                    class="material-symbols-outlined text-on-secondary-container text-[18px]"
+                    data-icon="verified"
+                    style="font-variation-settings: &quot;FILL&quot; 1"
+                    >verified</span
+                  >
+                  <span
+                    class="text-label-sm font-label-sm text-on-surface-variant"
+                    >Certification Prep</span
+                  >
+                </div>
+                <h4
+                  class="text-headline-sm font-headline-sm text-primary-container mb-2"
+                >
+                  Pipeline Integrity Management
+                </h4>
+                <p class="text-on-surface-variant font-body-sm mb-6 flex-1">
+                  Advanced strategies for ensuring the safety and longevity of
+                  midstream energy infrastructure.
+                </p>
+                <div
+                  class="border-t border-outline-variant pt-4 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-primary text-[20px]"
+                      data-icon="schedule"
+                      >schedule</span
+                    >
+                    <span
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                      >4 Weeks</span
+                    >
+                  </div>
+                  <span class="text-primary font-bold text-label-sm"
+                    >Enroll Now</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Course Card 3 -->
+            <div
+              class="course-card-hover bg-white rounded-lg border border-outline-variant overflow-hidden flex flex-col"
+            >
+              <div class="h-48 relative">
+                <div
+                  class="w-full h-full bg-cover bg-center"
+                  data-alt="An artistic representation of a safety helmet and high-visibility vest resting on a clean wooden table next to a digital tablet displaying an HSE audit checklist. The lighting is warm and reassuring, conveying a culture of safety and care. The background is a blurred industrial facility in the distance, emphasizing real-world application."
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBq8R-vUSMfzeC-1rSldfyKd6BPNgLwmNxUKG4LdhFbHRQP-wjhEiOvph4Y-a37rdOOA8IBA7_MzKPc9SO8fUSd8SJrSlu6dKWzWFEGR8nwMUojaKgy_mUzIgADTIX_I2AtnUw3-hulDqqYXGbac2rNZnRlo4pqefi_ZZPKY1pJP1lwVTrMD1pwVLgDigzQOOFiYIoF7Sd0Mf3WJqzmexZ1Gb0H_xAAzxCGmTGOgfjg5OnxWQnxcQw7bARBAAll4NOGfrZZFeUTAfwc&quot;);
+                  "
+                ></div>
+                <div class="absolute top-4 left-4">
+                  <span
+                    class="px-3 py-1 bg-tertiary-container text-tertiary-fixed text-label-sm font-label-sm rounded shadow-sm"
+                    >HSE</span
+                  >
+                </div>
+              </div>
+              <div class="p-6 flex-1 flex flex-col">
+                <div class="flex items-center gap-2 mb-3">
+                  <span
+                    class="material-symbols-outlined text-on-surface-variant text-[18px]"
+                    data-icon="workspace_premium"
+                    >workspace_premium</span
+                  >
+                  <span
+                    class="text-label-sm font-label-sm text-on-surface-variant"
+                    >Industry Standard</span
+                  >
+                </div>
+                <h4
+                  class="text-headline-sm font-headline-sm text-primary-container mb-2"
+                >
+                  Advanced Safety Leadership
+                </h4>
+                <p class="text-on-surface-variant font-body-sm mb-6 flex-1">
+                  Building a culture of safety and operational excellence in
+                  high-risk energy environments.
+                </p>
+                <div
+                  class="border-t border-outline-variant pt-4 flex items-center justify-between"
+                >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="material-symbols-outlined text-primary text-[20px]"
+                      data-icon="schedule"
+                      >schedule</span
+                    >
+                    <span
+                      class="text-label-sm font-label-sm text-on-surface-variant"
+                      >2 Weeks</span
+                    >
+                  </div>
+                  <div class="flex -space-x-2">
+                    <div
+                      class="w-6 h-6 rounded-full border-2 border-white bg-surface-dim"
+                    ></div>
+                    <div
+                      class="w-6 h-6 rounded-full border-2 border-white bg-primary-fixed"
+                    ></div>
+                    <div
+                      class="w-6 h-6 rounded-full border-2 border-white bg-secondary-fixed flex items-center justify-center text-[8px] font-bold"
+                    >
+                      +12
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Industry Certifications Highlight -->
+      <section class="py-stack-xl bg-white">
+        <div
+          class="container mx-auto px-margin-mobile md:px-margin-desktop text-center"
+        >
+          <h2
+            class="font-headline-md text-headline-md text-primary-container mb-12"
+          >
+            Professional Accreditation &amp; Partners
+          </h2>
+          <div
+            class="flex flex-wrap justify-center items-center gap-12 opacity-60 grayscale hover:grayscale-0 transition-all duration-500"
+          >
+            <div
+              class="h-12 w-32 bg-surface-variant rounded flex items-center justify-center text-label-md font-bold text-on-surface-variant"
+            >
+              IFP SCHOOL
+            </div>
+            <div
+              class="h-12 w-32 bg-surface-variant rounded flex items-center justify-center text-label-md font-bold text-on-surface-variant"
+            >
+              IHRDC
+            </div>
+            <div
+              class="h-12 w-32 bg-surface-variant rounded flex items-center justify-center text-label-md font-bold text-on-surface-variant"
+            >
+              SPE
+            </div>
+            <div
+              class="h-12 w-32 bg-surface-variant rounded flex items-center justify-center text-label-md font-bold text-on-surface-variant"
+            >
+              AAPG
+            </div>
+            <div
+              class="h-12 w-32 bg-surface-variant rounded flex items-center justify-center text-label-md font-bold text-on-surface-variant"
+            >
+              NUPRC
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Corporate Training B2B Section -->
+      <section class="py-stack-xl bg-primary relative overflow-hidden">
+        <!-- Decorative Pattern -->
+        <div class="absolute inset-0 opacity-5">
+          <div class="grid grid-cols-12 h-full">
+            <div class="col-span-1 border-r border-white"></div>
+            <div class="col-span-1 border-r border-white"></div>
+            <div class="col-span-1 border-r border-white"></div>
+            <div class="col-span-1 border-r border-white"></div>
+            <div class="col-span-1 border-r border-white"></div>
+            <div class="col-span-1 border-r border-white"></div>
+          </div>
+        </div>
+        <div
+          class="container mx-auto px-margin-mobile md:px-margin-desktop relative z-10"
+        >
+          <div
+            class="max-w-4xl mx-auto bg-white rounded-xl overflow-hidden flex flex-col md:flex-row premium-shadow"
+          >
+            <div class="md:w-1/2 p-12 flex flex-col justify-center">
+              <span
+                class="text-secondary font-label-md text-label-md uppercase tracking-widest mb-4"
+                >Enterprise Solutions</span
+              >
+              <h2
+                class="text-headline-lg text-primary-container font-headline-lg mb-6"
+              >
+                Upskill Your Entire Technical Workforce
+              </h2>
+              <p class="text-on-surface-variant font-body-md mb-8">
+                Danvic provides scalable corporate learning portals for NOCs and
+                IOCs. Custom curricula, administrative dashboards, and
+                measurable progress tracking for your engineering teams.
+              </p>
+              <ul class="space-y-4 mb-8">
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    data-icon="check_circle"
+                    >check_circle</span
+                  >
+                  <span class="text-body-sm font-body-sm"
+                    >Tailored training pathways based on company goals.</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    data-icon="check_circle"
+                    >check_circle</span
+                  >
+                  <span class="text-body-sm font-body-sm"
+                    >LMS Integration or Hosted Platform options.</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="material-symbols-outlined text-secondary"
+                    data-icon="check_circle"
+                    >check_circle</span
+                  >
+                  <span class="text-body-sm font-body-sm"
+                    >Dedicated account managers and technical support.</span
+                  >
+                </li>
+              </ul>
+              <button
+                class="px-8 py-4 bg-primary text-white font-label-md text-label-md rounded hover:opacity-95 transition-opacity"
+              >
+                Request Corporate Prospectus
+              </button>
+            </div>
+            <div class="md:w-1/2 bg-surface-container relative min-h-[300px]">
+              <div
+                class="w-full h-full bg-cover bg-center"
+                data-alt="A sophisticated shot of a corporate boardroom table with several professional tablets showing progress charts and technical course modules. The lighting is elegant and soft, reflecting off polished wood and glass. A large digital screen in the background shows a map of Africa with training hub locations highlighted in glowing green. The mood is one of global corporate leadership."
+                style="
+                  background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCZikmw0KXQFVaY4_uq2VBzZmA1a05CuQHDpUC93tVmHq9NBpPv3YN-DlT6t3NPwDXGYsmNOInXwIyAKEECea6N02eNYHdk_iQRktAqM0Oa5Jc2YE-rUuIXWCOfNQb_hsvZqRjqkRMwUlkUAsVyEa-g8Uc3ePPweYlz7ZGMEnbQhO6zzR148hvETnNon8l5mAeMTXxE4KZxKbEuayxkzE_gucNNou7k90x6Ug5bWKZvRqegTazF9HmSWXHseEJXEGsnzosguqsxIVZE&quot;);
+                "
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-primary-container text-white py-16">
+      <div
+        class="container mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-4 gap-12"
+      >
+        <div class="col-span-1 md:col-span-1">
+          <img
+            alt="DANVIC PETROLEUM Logo"
+            class="h-10 mb-6 brightness-0 invert"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8nUiTkuLs4JKJCgsd0mSUT1W2LqaYlfXOdqTCndiXrpFUGFhTG2pFydBAr8f3pZdQ4VZH0sXZZ5tyu6S2EzLdxhW11x8ob1cKbRmW4DiI3PgOKD_3Rj2j5JR7uCQmEpDTRGRxil9oFjWVuXESSQDTMncZc-KedcoKaMRQmGwkFEbEpNqphlZ4sbzUjCGggqNFXL8LXAVDUc1SjJb1noi_6TPqBB2CBAOHMsIUq57HAH4Z90taHrdkLA3cPKLhGYcDJ0HCVRhK4mGI"
+          />
+          <p class="text-on-primary-container text-body-sm font-body-sm">
+            Leading the advancement of energy professionals across the African
+            continent through technical excellence.
+          </p>
+        </div>
+        <div>
+          <h5
+            class="font-label-md text-label-md uppercase tracking-wider mb-6 text-primary-fixed"
+          >
+            Training Categories
+          </h5>
+          <ul
+            class="space-y-4 text-on-primary-container text-body-sm font-body-sm"
+          >
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Petroleum Geoscience</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Reservoir Engineering</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Drilling &amp; Completions</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Health &amp; Safety (HSE)</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h5
+            class="font-label-md text-label-md uppercase tracking-wider mb-6 text-primary-fixed"
+          >
+            Quick Links
+          </h5>
+          <ul
+            class="space-y-4 text-on-primary-container text-body-sm font-body-sm"
+          >
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Course Catalog</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Corporate Training</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >About Danvic</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white transition-colors" href="#"
+                >Contact Support</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h5
+            class="font-label-md text-label-md uppercase tracking-wider mb-6 text-primary-fixed"
+          >
+            Stay Updated
+          </h5>
+          <p class="text-on-primary-container text-body-sm font-body-sm mb-4">
+            Get the latest technical insights and course updates.
+          </p>
+          <div class="flex gap-2">
+            <input
+              class="bg-white/10 border border-white/20 rounded px-4 py-2 text-white w-full focus:ring-1 focus:ring-secondary focus:outline-none text-body-sm"
+              placeholder="Email address"
+              type="email"
+            />
+            <button
+              class="p-2 bg-secondary text-white rounded hover:bg-on-secondary-fixed-variant"
+            >
+              <span class="material-symbols-outlined" data-icon="send"
+                >send</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="container mx-auto px-margin-mobile md:px-margin-desktop mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-on-primary-container text-label-sm font-label-sm"
+      >
+        <p>© 2024 Danvic Petroleum International. All Rights Reserved.</p>
+        <div class="flex gap-8">
+          <a class="hover:text-white" href="#">Privacy Policy</a>
+          <a class="hover:text-white" href="#">Terms of Service</a>
+          <a class="hover:text-white" href="#">Accreditation Details</a>
+        </div>
+      </div>
+    </footer>
+    <!-- Mobile Bottom Nav (Per predicted components) -->
+    <nav
+      class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface shadow-lg md:hidden"
+    >
+      <a
+        class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 active:scale-90 transition-all duration-200"
+        href="#"
+      >
+        <span class="material-symbols-outlined" data-icon="home">home</span>
+        <span class="text-label-sm font-label-sm">Home</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all"
+        href="#"
+      >
+        <span class="material-symbols-outlined" data-icon="school">school</span>
+        <span class="text-label-sm font-label-sm">Catalog</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all"
+        href="#"
+      >
+        <span class="material-symbols-outlined" data-icon="menu_book"
+          >menu_book</span
+        >
+        <span class="text-label-sm font-label-sm">Learning</span>
+      </a>
+      <a
+        class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all"
+        href="#"
+      >
+        <span class="material-symbols-outlined" data-icon="analytics"
+          >analytics</span
+        >
+        <span class="text-label-sm font-label-sm">Insights</span>
+      </a>
+    </nav>
+    <script>
+      // Simple intersection observer for reveal animations
+      const observerOptions = {
+        threshold: 0.1,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("opacity-100", "translate-y-0");
+            entry.target.classList.remove("opacity-0", "translate-y-10");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll("section").forEach((section) => {
+        section.classList.add(
+          "transition-all",
+          "duration-700",
+          "opacity-0",
+          "translate-y-10",
+        );
+        observer.observe(section);
+      });
+
+      // Initialize header scroll effect
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 20) {
+          header.classList.add("glass-effect", "shadow-md");
+          header.classList.remove("bg-surface");
+        } else {
+          header.classList.remove("glass-effect", "shadow-md");
+          header.classList.add("bg-surface");
+        }
+      });
+    </script>
+  </body>
+</html>

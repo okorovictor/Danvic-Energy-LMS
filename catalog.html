@@ -1,0 +1,764 @@
+<!doctype html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Course Catalog | DANVIC PETROLEUM</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#e5e2e1",
+              background: "#fcf9f8",
+              "surface-container-highest": "#e5e2e1",
+              outline: "#72796e",
+              "on-secondary-fixed": "#002202",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#313030",
+              "surface-tint": "#3c6936",
+              "surface-container-high": "#eae7e7",
+              primary: "#002402",
+              "primary-fixed": "#bcf0b0",
+              "primary-container": "#0e3b0e",
+              surface: "#fcf9f8",
+              "on-background": "#1c1b1b",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#a1d496",
+              "on-tertiary-container": "#c59300",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f6f3f2",
+              "on-tertiary-fixed-variant": "#5c4300",
+              "on-error": "#ffffff",
+              "tertiary-container": "#433000",
+              "on-primary-container": "#77a76e",
+              "secondary-container": "#aff4a3",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-fixed-variant": "#125215",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed-variant": "#245021",
+              "outline-variant": "#c2c9bc",
+              "tertiary-fixed-dim": "#f6be39",
+              "on-surface": "#1c1b1b",
+              "primary-fixed-dim": "#a1d496",
+              "on-secondary": "#ffffff",
+              tertiary: "#291c00",
+              "secondary-fixed-dim": "#94d78a",
+              "on-primary-fixed": "#002202",
+              "on-secondary-container": "#347130",
+              "tertiary-fixed": "#ffdfa0",
+              error: "#ba1a1a",
+              "secondary-fixed": "#aff4a3",
+              "error-container": "#ffdad6",
+              "on-primary": "#ffffff",
+              secondary: "#2e6b2b",
+              "on-surface-variant": "#42493f",
+              "surface-container": "#f0eded",
+              "on-tertiary-fixed": "#261a00",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "stack-sm": "0.5rem",
+              "stack-md": "1rem",
+              "stack-xs": "0.25rem",
+              "stack-xl": "4rem",
+              "margin-mobile": "1rem",
+              "container-max": "1280px",
+              gutter: "1.5rem",
+              "stack-lg": "2rem",
+              "margin-desktop": "2rem",
+            },
+            fontFamily: {
+              "body-sm": ["Inter"],
+              "headline-xl": ["Manrope"],
+              "label-md": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-md": ["Manrope"],
+              "headline-lg": ["Manrope"],
+              "body-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Manrope"],
+              "headline-sm": ["Manrope"],
+            },
+            fontSize: {
+              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+              "headline-xl": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "700" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .premium-shadow {
+        box-shadow: 0 4px 20px rgba(14, 59, 14, 0.08);
+      }
+      .card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 32px rgba(14, 59, 14, 0.12);
+      }
+      .glass-header {
+        backdrop-filter: blur(8px);
+        background: rgba(252, 249, 248, 0.85);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-on-background font-body-md min-h-screen">
+    <!-- TopAppBar -->
+    <header
+      class="flex justify-between items-center px-4 md:px-8 h-16 w-full fixed top-0 z-50 bg-surface border-b border-outline-variant"
+    >
+      <div class="flex items-center gap-4">
+        <h1
+          class="text-headline-sm font-headline-sm font-bold text-primary-container tracking-tight"
+        >
+          DANVIC PETROLEUM
+        </h1>
+      </div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="index.html"
+          >Home</a
+        >
+        <a
+          class="text-label-md font-label-md text-primary font-bold"
+          href="catalog.html"
+          >Catalog</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="dashboard.html"
+          >Dashboard</a
+        >
+        <a
+          class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors"
+          href="my-learning.html"
+          >My Learning</a
+        >
+      </nav>
+      <div class="flex items-center gap-3">
+        <button
+          class="p-2 hover:bg-surface-variant rounded-full transition-colors active:scale-95 md:hidden"
+        >
+          <span class="material-symbols-outlined text-primary-container"
+            >menu</span
+          >
+        </button>
+        <button
+          class="p-2 hover:bg-surface-variant rounded-full hidden sm:block"
+        >
+          <span class="material-symbols-outlined">notifications</span>
+        </button>
+        <div
+          class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container cursor-pointer active:scale-95 transition-transform"
+        >
+          <img
+            class="w-full h-full object-cover"
+            data-alt="A professional studio portrait of a senior petroleum engineer in business attire, looking confident and approachable. The lighting is soft and cinematic, highlighting their experienced features against a blurred background of a high-tech corporate office. The overall mood is authoritative and intelligent, consistent with a premium educational platform for energy professionals."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt3snvlXEwtMkzbAckwNA0hJsm-XlNAhUQSvFV6FnrYdyPpwVLgsDq6cSUrx5WISzS_VgrfWDhlWYg4Rj7-kigpLlizhIhnfb1J4gijJu7NjNlWKoDjhQKGF6Dk08zHj6avC9jSii2WH1A4MB_sjy5ZDdggv685K1gfSHpfh3S9fVPzzTi78rT4Wv0k9QAHWYKAV_dhbN6xswSLzih4mmveMkHhAvngv028c8q4nUNVkNUpxQrM1iAPkmoR2XXT68ejjOLLh7mZ_Yp"
+          />
+        </div>
+      </div>
+    </header>
+    <main class="pt-24 pb-32 px-4 md:px-8 max-w-7xl mx-auto">
+      <!-- Hero Section & Search -->
+      <section class="mb-12">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8"
+        >
+          <div>
+            <span
+              class="text-secondary font-label-md tracking-widest uppercase mb-2 block"
+              >Professional Training</span
+            >
+            <h2
+              class="text-headline-lg font-headline-lg text-primary-container"
+            >
+              Knowledge Portfolio
+            </h2>
+            <p class="text-body-lg text-on-surface-variant max-w-2xl">
+              Advanced technical courses curated for the next generation of
+              energy leaders and geoscientists.
+            </p>
+          </div>
+        </div>
+        <!-- Advanced Search Bar -->
+        <div class="relative max-w-4xl group">
+          <div
+            class="absolute inset-y-0 left-4 flex items-center pointer-events-none"
+          >
+            <span
+              class="material-symbols-outlined text-on-surface-variant group-focus-within:text-primary transition-colors"
+              >search</span
+            >
+          </div>
+          <input
+            class="w-full pl-12 pr-24 py-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:ring-2 focus:ring-primary focus:border-primary transition-all shadow-sm font-body-md"
+            placeholder="Search by discipline, instructor, or course code..."
+            type="text"
+          />
+          <button
+            class="absolute right-3 top-2.5 px-6 py-2 bg-primary-container text-on-primary-container font-label-md rounded-lg hover:bg-primary transition-colors"
+          >
+            Search
+          </button>
+        </div>
+        <!-- Filter Chips -->
+        <div class="flex flex-wrap gap-3 mt-6">
+          <button
+            class="px-4 py-1.5 bg-primary-container text-on-primary-container rounded-full flex items-center gap-2 text-label-sm font-label-sm"
+          >
+            All Disciplines
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+          <div class="h-8 w-[1px] bg-outline-variant mx-1"></div>
+          <button
+            class="px-4 py-1.5 border border-outline-variant hover:bg-surface-variant text-on-surface-variant rounded-full text-label-sm font-label-sm transition-colors"
+          >
+            Exploration
+          </button>
+          <button
+            class="px-4 py-1.5 border border-outline-variant hover:bg-surface-variant text-on-surface-variant rounded-full text-label-sm font-label-sm transition-colors"
+          >
+            Production
+          </button>
+          <button
+            class="px-4 py-1.5 border border-outline-variant hover:bg-surface-variant text-on-surface-variant rounded-full text-label-sm font-label-sm transition-colors"
+          >
+            HSE &amp; Risk
+          </button>
+          <button
+            class="px-4 py-1.5 border border-outline-variant hover:bg-surface-variant text-on-surface-variant rounded-full text-label-sm font-label-sm transition-colors"
+          >
+            Reservoir Mgmt
+          </button>
+          <button
+            class="px-4 py-1.5 border border-outline-variant hover:bg-surface-variant text-on-surface-variant rounded-full text-label-sm font-label-sm transition-colors"
+          >
+            Certification Track
+          </button>
+          <button
+            class="ml-auto flex items-center gap-1 text-primary font-label-sm hover:underline"
+          >
+            <span class="material-symbols-outlined text-[18px]">tune</span>
+            Filters
+          </button>
+        </div>
+      </section>
+      <!-- Course Grid -->
+      <section
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter"
+      >
+        <!-- Course Card 1 -->
+        <div
+          class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden premium-shadow card-hover transition-all duration-300 flex flex-col"
+        >
+          <div class="h-48 relative overflow-hidden group">
+            <img
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              data-alt="A detailed 3D technical visualization of a high-tech offshore drilling platform during sunset. The scene uses deep energy greens and warm golden light. The style is clean, corporate, and highly professional, emphasizing the scale and engineering complexity of the energy industry. Atmospheric mist and sharp technical details create a sense of authority."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOSUz3SyCo_07l9ogjMHJOjyncVk384b7RM4mdfmmUj-FfsF_gZYghOQGHqBcqrasrfKWztz4zpxCUAAhvVTlnDylbz_6Zmbv3j-dRnbrBSuB6cll2dW1v4eIr2gn2yVR3OeOHq89_mCf2JnGWOzsr6-L4K-wN_UqLT35vaRMSFvgkxR6f2Tgi6XqKruYQQcK2VD0ZdkNpgssMgqAlYaE9cT_eSqbrT57S7UzdIjjmymU3nz74M04XTiYlnWd3e82aBZp_Pw4Lol3K"
+            />
+            <div class="absolute top-4 left-4">
+              <span
+                class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded text-label-sm font-label-sm flex items-center gap-1 shadow-md"
+              >
+                <span
+                  class="material-symbols-outlined text-[14px]"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >verified</span
+                >
+                Professional Cert
+              </span>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-secondary font-label-sm uppercase tracking-tighter"
+                >Geoscience</span
+              >
+              <span class="text-outline-variant">•</span>
+              <span class="text-on-surface-variant text-label-sm"
+                >40 Hours</span
+              >
+            </div>
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-3">
+              Advanced Well Logging &amp; Formation Evaluation
+            </h3>
+            <p class="text-body-sm text-on-surface-variant mb-6 flex-1">
+              In-depth analysis of petrophysical data, wireline tools, and
+              interpretation techniques for complex reservoirs.
+            </p>
+            <div
+              class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-surface-variant">
+                  <img
+                    class="w-full h-full rounded-full object-cover"
+                    data-alt="Close-up of a professional instructor, a man in his 50s with grey hair and glasses, representing expertise in geosciences. He has a warm but serious expression, suited for a high-level corporate training environment. The image is crisp and clear with a neutral studio background."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzurJzXG52IcENl1EVfapS30IV8UTXfcInaLZmkbttD1VHUPDwhzHW4CVkcC0gmt2P5VPoesdOjS2vxEZSliqZekFM9FJxSz7R_iLVAXcdibEYyuFBO2Rv8kuTZdHuxm_GpgYteXm_hwRGOAGJFY6_nmLFQoTkQ1lf377Sji2H-paHijV6tSBYPeasurmOsbAWpdyEYuR3lxaSbbCjSGO89Mp71SDGvD9u8VtlQsJiJPxP1r8dtbVwuQ-x7vpyAEioEdT37nguy9gS"
+                  />
+                </div>
+                <div>
+                  <p class="text-label-sm font-label-sm text-on-surface">
+                    Dr. Adebayo O.
+                  </p>
+                  <div class="flex items-center">
+                    <span
+                      class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >star</span
+                    >
+                    <span class="text-label-sm ml-1 text-on-surface-variant"
+                      >4.9 (124)</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <button
+                class="p-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Course Card 2 -->
+        <div
+          class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden premium-shadow card-hover transition-all duration-300 flex flex-col"
+        >
+          <div class="h-48 relative overflow-hidden group">
+            <img
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              data-alt="A cinematic, high-contrast image of a modern oil refinery control room with glowing blue screens and data visualizations. A professional engineer's silhouette is visible in the foreground, looking at complex graphs. The lighting uses deep greens and cool greys to maintain a corporate excellence aesthetic. The focus is on precision and technical intelligence."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1mZKQ42hIpYzpSCR5YrMKA6x2jGtmaCRfxE1tFqJ6J0eaf-fMfExWIfOVkVOEy-0disxSg1ustptuAc4K32uR-nlBNNgc8ZQL5KJ67trkPf4xPecdnKZ4n4CzeJCO9Wb4VRqkJkB9KKfeAB3CnuYAfvF5rF4x10snJnT2cIo-7PN8x822QnLLdvpvUkZ19AlMsekuGS6yY0CgH5kW0KQ_aeMzEnXOa5IroDYlEnYTeQ_lWIBmmIx3qeT49QnXeZkkOkVAYTGE3hTs"
+            />
+            <div class="absolute top-4 left-4">
+              <span
+                class="bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded text-label-sm font-label-sm flex items-center gap-1 shadow-md"
+              >
+                Industry Leader
+              </span>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-secondary font-label-sm uppercase tracking-tighter"
+                >HSE Management</span
+              >
+              <span class="text-outline-variant">•</span>
+              <span class="text-on-surface-variant text-label-sm"
+                >24 Hours</span
+              >
+            </div>
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-3">
+              HSE Management Systems in Oil &amp; Gas Operations
+            </h3>
+            <p class="text-body-sm text-on-surface-variant mb-6 flex-1">
+              Implementing international safety standards and risk mitigation
+              strategies in high-stakes environments.
+            </p>
+            <div
+              class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-surface-variant">
+                  <img
+                    class="w-full h-full rounded-full object-cover"
+                    data-alt="A professional headshot of a female energy consultant in her late 30s. She wears a professional suit and has a confident, technical expert appearance. The background is a soft-focus industrial setting. The image emphasizes authority and professional integrity in the petroleum sector."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCojsavhvJDtP3wAjjOmLNYOQ05JEBnoWdHeuclBzPI9lGF2Drk3LzFr03ei6QouDkogeOrhcVm0JcETmvlHduDWIR0str3-cebxvh_53Ru3_elUCRNnxv6L1cuaAZkxjfbysYUiLEbRyXVh4-UKFmrR_63D9heYCM6qvBamLswhGXUyLlJq6Lr1Hk0e9YSKpEWxGAjXstVA9jIG6j-l-wO4kELqmAIELvJmYa0U-CLsloR5oJ6L8IjyK143nbbSe-kOUxpH41TMYug"
+                  />
+                </div>
+                <div>
+                  <p class="text-label-sm font-label-sm text-on-surface">
+                    Engr. Sarah Chen
+                  </p>
+                  <div class="flex items-center">
+                    <span
+                      class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >star</span
+                    >
+                    <span class="text-label-sm ml-1 text-on-surface-variant"
+                      >4.8 (89)</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <button
+                class="p-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Course Card 3 -->
+        <div
+          class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden premium-shadow card-hover transition-all duration-300 flex flex-col"
+        >
+          <div class="h-48 relative overflow-hidden group">
+            <img
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              data-alt="Abstract 3D rendering of seismic data maps and geological strata. The visualization uses a professional palette of deep forest green, amber, and slate grey. High-resolution textures and glowing lines represent sub-surface data analysis. The atmosphere is quiet, analytical, and technologically advanced, suggesting high-level scientific research."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwqY6FExs9GgBRFWWDbpguP6u9h9WMx1Wj164HaR5ZWlGrj7LpC0oy_VWonb7Y0Y2teuli-0MwxhDGCKEJ_8TGhw2CawkJjFPPk0xBJOEV4MC7yoMsSHTf3ZEQVXXBsOEWR0uxvePbOaaEebap-HKmqdsUlb3q5na7yG191ge1fSCwBOea1RuAmGBxL5RP1FX7OW4u4x8oMFhHqti9xiP-k3wmUA_bpo4hGwIMvMRhQpdyA5GDIxnCxiSeaQ9sX25rrWIr9BCNFolQ"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-secondary font-label-sm uppercase tracking-tighter"
+                >Reservoir</span
+              >
+              <span class="text-outline-variant">•</span>
+              <span class="text-on-surface-variant text-label-sm"
+                >60 Hours</span
+              >
+            </div>
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-3">
+              Reservoir Simulation and Modern Modeling
+            </h3>
+            <p class="text-body-sm text-on-surface-variant mb-6 flex-1">
+              Advanced numerical methods for predicting reservoir performance
+              and optimizing recovery factors.
+            </p>
+            <div
+              class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-surface-variant">
+                  <img
+                    class="w-full h-full rounded-full object-cover"
+                    data-alt="Portrait of a senior male professional, clearly an industry veteran with white hair and a kind, intelligent expression. He is wearing a classic button-down shirt. The photo is taken in natural, soft window light in a professional study filled with technical books. It conveys deep wisdom and educational excellence."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnOTnshj7PnXNUmgo2ogqs_V1dNWiWuWEgeugcvDk4MlDX1HqqNWhgVRWdwBA_xjIeB0pWEX-fl0N14xM1IpwSI1Z39xoZytkGxu_NtlCgP3WUPq7tkB0NBXygO1uATxqN7RLbfvlRp7Y2jz3ygdWhDxU-dKhFCJ2mSCCFC4FfGiCaia_i_cwePXeCSRVglhkRT3zcYPIOmCeKf-p4y7rgtcozshPHNF2Fw-75POE4gXTC4BTmGKjNxU7wV57gtgdn-XLQGknpc4yw"
+                  />
+                </div>
+                <div>
+                  <p class="text-label-sm font-label-sm text-on-surface">
+                    Prof. James Miller
+                  </p>
+                  <div class="flex items-center">
+                    <span
+                      class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >star</span
+                    >
+                    <span class="text-label-sm ml-1 text-on-surface-variant"
+                      >5.0 (202)</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <button
+                class="p-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Course Card 4 -->
+        <div
+          class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden premium-shadow card-hover transition-all duration-300 flex flex-col"
+        >
+          <div class="h-48 relative overflow-hidden group">
+            <img
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              data-alt="Highly detailed macro photography of a high-grade diamond drill bit and core samples in a laboratory setting. The lighting is cold and clinical, emphasizing the metallic textures and geological patterns. The color story is predominantly metallic greys and deep greens, conveying industrial precision and scientific rigor."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL46n8pkRLah_RszYe6y8mnBAxLzBnCuJJPERY9Nj5imfp-Kbh1Els6axRxSF8u7VKa-eTrJ1TtwnsLd4Y1XFcO2VoXjdoOrxvir26xC_mGz_9Sv6qqK-f9SH5kpQpLAuIpL-E7BW6Beiw6aWCPlexEmUdg7IakvcRBtJTOpgn1TvoCju89_JOr-mHuuA7Q9R3c8sumrQI8o8lgOVAL1kq9BSCQZaiCkdHt8pcBitXbj2pclfO8X5aGJPxQfs9WqSb50iqXUb7UcLy"
+            />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-secondary font-label-sm uppercase tracking-tighter"
+                >Production</span
+              >
+              <span class="text-outline-variant">•</span>
+              <span class="text-on-surface-variant text-label-sm"
+                >32 Hours</span
+              >
+            </div>
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-3">
+              Deepwater Completion Technologies
+            </h3>
+            <p class="text-body-sm text-on-surface-variant mb-6 flex-1">
+              Strategic approaches to deepwater well architecture, subsea
+              hardware, and intervention systems.
+            </p>
+            <div
+              class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-surface-variant">
+                  <img
+                    class="w-full h-full rounded-full object-cover"
+                    data-alt="Headshot of a middle-aged male engineering professional. He has a focused, intelligent look and is wearing a dark polo shirt with a subtle corporate logo. The background is a clean, modern lab. The image is lit with high-end photographic techniques, emphasizing a premium educational standard."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJDtp-9uhICmVUVHFT9MYHEuqVfcGKVpsRJ1TPdu5ZgH1cM8X5gn1Ru3ygTl-J__jygAOL0LreH9kVwnt2H75V-dHnGCvIzzl3XPgsYM3YGBPCSILfu7f_Lr_FBIvMIeTre4v22kZudrEpFxE4Gbp9Lg9Kl7TncpAFezae5FBgLf8PhvvrXxRWkpcXWfHG8rQKvGnaJND5_62TPzxx8Y5Biq3tWUzhZMHHYp32k5hpgBi-un4CEB18r6hvaOnDep2tizEN8axmWYqO"
+                  />
+                </div>
+                <div>
+                  <p class="text-label-sm font-label-sm text-on-surface">
+                    Dr. Robert Vance
+                  </p>
+                  <div class="flex items-center">
+                    <span
+                      class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >star</span
+                    >
+                    <span class="text-label-sm ml-1 text-on-surface-variant"
+                      >4.7 (56)</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <button
+                class="p-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Course Card 5 -->
+        <div
+          class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden premium-shadow card-hover transition-all duration-300 flex flex-col"
+        >
+          <div class="h-48 relative overflow-hidden group">
+            <img
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              data-alt="A vast landscape of a modern photovoltaic solar farm integrated with natural gas infrastructure. The image shows the energy transition in action. The photography is high-key with clear blue skies and sharp, clean industrial lines. The palette is dominated by deep energy greens and bright daylight whites, projecting a future-forward, institutional authority."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3VBkTyz5O57i_vqqg4NYdnrd8LV6yoVfJbLiwE-i2k9K_kaSrha8_F2CkhVAo2Be_yIG3eDR-WBe8fqpp2TDTaFZZgO-fAbuqOGc7wfTnr2yZCyr7g5VzcqY6hfLR-MokoMPwq9nc6gToe3vvWbC4lJex89-5fjmDRDDsvDwjP0xb0OXRUZznJRSrHv7ScYF2yHoUlXYEevfgOneP04OWb8iOJpVRBDDyNfNlh0xw5Dj1U6HQUJlP6zViFhxuo2FodFmzQobreT68"
+            />
+            <div class="absolute top-4 left-4">
+              <span
+                class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded text-label-sm font-label-sm flex items-center gap-1 shadow-md"
+              >
+                <span
+                  class="material-symbols-outlined text-[14px]"
+                  style="font-variation-settings: &quot;FILL&quot; 1"
+                  >verified</span
+                >
+                Professional Cert
+              </span>
+            </div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 mb-3">
+              <span
+                class="text-secondary font-label-sm uppercase tracking-tighter"
+                >Strategic Mgmt</span
+              >
+              <span class="text-outline-variant">•</span>
+              <span class="text-on-surface-variant text-label-sm"
+                >45 Hours</span
+              >
+            </div>
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-3">
+              Energy Transition &amp; Carbon Management
+            </h3>
+            <p class="text-body-sm text-on-surface-variant mb-6 flex-1">
+              Frameworks for navigating the shift to low-carbon energy systems
+              while maintaining operational efficiency.
+            </p>
+            <div
+              class="flex items-center justify-between mt-auto pt-6 border-t border-outline-variant"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-surface-variant">
+                  <img
+                    class="w-full h-full rounded-full object-cover"
+                    data-alt="Close-up portrait of an experienced female energy policy expert in her 40s. She looks thoughtful and resolute, wearing a blazer. The lighting is sophisticated and directional, creating a powerful corporate presence. The image fits a technical intelligence theme for professional learners."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOODjuPGtpXsFM6VAQHxsP3raz5Fi6KFQ_hZo-welmrbA7HAPyckyOFRYzmcEoKDy76RbN1-MeCwLEJY9ItdZHfLpfNDH_jqRBM1w2Ai2yeEDxe8JfEjQCPGt16OBr4LTW74m0uUjlaP5i6gZFd-9Z6mSrOZqKS807Dp9OqONuuZytgfiFkzV9on37Jo3h8xTZwMAEM9HqmlAnsON8MVcsAlHSSm_E50FCuPGX-u0YjBkGHIFtiD8tetWc1iUuIa-eyZbr-mgKSLs_"
+                  />
+                </div>
+                <div>
+                  <p class="text-label-sm font-label-sm text-on-surface">
+                    Ms. Elena Petrova
+                  </p>
+                  <div class="flex items-center">
+                    <span
+                      class="material-symbols-outlined text-tertiary-fixed-dim text-[14px]"
+                      style="font-variation-settings: &quot;FILL&quot; 1"
+                      >star</span
+                    >
+                    <span class="text-label-sm ml-1 text-on-surface-variant"
+                      >4.9 (312)</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <button
+                class="p-2 rounded-lg bg-primary-container text-on-primary-container hover:bg-primary transition-colors"
+              >
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <!-- Course Card 6 (Empty/Add more state) -->
+        <div
+          class="bg-surface-container rounded-xl border-2 border-dashed border-outline-variant flex flex-col items-center justify-center p-8 text-center group cursor-pointer hover:bg-surface-container-high transition-colors"
+        >
+          <div
+            class="w-16 h-16 rounded-full bg-surface-container-lowest flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-sm"
+          >
+            <span class="material-symbols-outlined text-primary text-3xl"
+              >add</span
+            >
+          </div>
+          <h4 class="text-headline-sm font-headline-sm text-primary mb-2">
+            Request Custom Training
+          </h4>
+          <p class="text-body-sm text-on-surface-variant max-w-xs">
+            Need a specific curriculum for your corporate team? Our experts can
+            design a bespoke training program.
+          </p>
+        </div>
+      </section>
+      <!-- Pagination / Load More -->
+      <div class="mt-16 flex flex-col items-center gap-4">
+        <button
+          class="px-8 py-3 bg-white border border-primary text-primary font-label-md rounded hover:bg-primary hover:text-white transition-all shadow-sm"
+        >
+          Load More Courses
+        </button>
+        <p class="text-label-sm text-on-surface-variant">
+          Showing 5 of 42 technical courses
+        </p>
+      </div>
+    </main>
+    <!-- BottomNavBar (Mobile Only) -->
+    <nav
+      class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface shadow-lg border-t border-outline-variant"
+    >
+      <div
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-label-sm font-label-sm">Home</span>
+      </div>
+      <div
+        class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 scale-90"
+      >
+        <span class="material-symbols-outlined">school</span>
+        <span class="text-label-sm font-label-sm">Catalog</span>
+      </div>
+      <div
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">menu_book</span>
+        <span class="text-label-sm font-label-sm">My Learning</span>
+      </div>
+      <div
+        class="flex flex-col items-center justify-center text-on-surface-variant"
+      >
+        <span class="material-symbols-outlined">analytics</span>
+        <span class="text-label-sm font-label-sm">Insights</span>
+      </div>
+    </nav>
+    <script>
+      // Micro-interaction for hover states and transitions
+      document.querySelectorAll("button").forEach((button) => {
+        button.addEventListener("mousedown", () => {
+          button.classList.add("scale-95");
+        });
+        button.addEventListener("mouseup", () => {
+          button.classList.remove("scale-95");
+        });
+        button.addEventListener("mouseleave", () => {
+          button.classList.remove("scale-95");
+        });
+      });
+
+      // Search Input Focus Atmospheric Effect
+      const searchInput = document.querySelector('input[type="text"]');
+      const searchContainer = searchInput.parentElement;
+
+      searchInput.addEventListener("focus", () => {
+        searchContainer.classList.add("shadow-xl");
+        searchContainer.style.transform = "scale(1.01)";
+      });
+
+      searchInput.addEventListener("blur", () => {
+        searchContainer.classList.remove("shadow-xl");
+        searchContainer.style.transform = "scale(1)";
+      });
+    </script>
+  </body>
+</html>
